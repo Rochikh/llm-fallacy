@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L'illusion de compétence à l'ère de l'IA — Le LLM Fallacy</title>
+<meta name="description" content="Synthèse infographique de l'article de Kim, Yu &amp; Yi (2026) sur le LLM Fallacy : l'erreur d'attribution cognitive qui te fait croire que la compétence de la machine est devenue la tienne.">
+<meta name="author" content="Rochane Kherbouche">
+
+<!-- Open Graph pour LinkedIn et autres -->
+<meta property="og:title" content="L'illusion de compétence à l'ère de l'IA">
+<meta property="og:description" content="Tu produis avec l'IA. Mais sais-tu vraiment faire ? Synthèse infographique de l'article de Kim, Yu & Yi (2026) sur le LLM Fallacy.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://llm-fallacy.rochane.fr">
+<meta property="og:image" content="https://llm-fallacy.rochane.fr/llm_fallacy_infographie.png">
+<meta property="og:locale" content="fr_FR">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="L'illusion de compétence à l'ère de l'IA">
+<meta name="twitter:description" content="Tu produis avec l'IA. Mais sais-tu vraiment faire ?">
+<meta name="twitter:image" content="https://llm-fallacy.rochane.fr/llm_fallacy_infographie.png">
+
+<!-- Polices -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,700;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --cream: #F4EFE6;
+    --terracotta: #B85C3C;
+    --terracotta-dark: #6B2E1A;
+    --sage: #7A8B6F;
+    --sage-dark: #3D4A36;
+    --ink: #2A2520;
+    --serif: 'Fraunces', Georgia, serif;
+    --sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--sans);
+    color: var(--ink);
+    background: var(--cream);
+    line-height: 1.6;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Bandeau supérieur */
+  .header-bar {
+    background: var(--terracotta);
+    color: var(--cream);
+    padding: 14px 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+  }
+
+  /* Hero */
+  .hero {
+    padding: 80px 32px 60px;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  .hero-eyebrow {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--sage);
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+  }
+
+  .hero h1 {
+    font-family: var(--serif);
+    font-size: clamp(42px, 7vw, 84px);
+    font-weight: 700;
+    line-height: 1.05;
+    color: var(--terracotta-dark);
+    margin-bottom: 16px;
+    letter-spacing: -0.02em;
+  }
+
+  .hero h1 em {
+    font-style: italic;
+    font-weight: 400;
+    color: var(--terracotta);
+    display: block;
+  }
+
+  .hero-divider {
+    width: 80px;
+    height: 3px;
+    background: var(--sage);
+    margin: 32px 0;
+  }
+
+  .hero-lede {
+    font-family: var(--serif);
+    font-size: clamp(20px, 2.4vw, 26px);
+    font-weight: 400;
+    line-height: 1.45;
+    color: var(--sage-dark);
+    max-width: 700px;
+  }
+
+  /* Source */
+  .source-block {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 32px 60px;
+  }
+
+  .source-label {
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--sage);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+
+  .source-citation {
+    font-size: 15px;
+    color: var(--ink);
+    line-height: 1.6;
+  }
+
+  .source-citation a {
+    color: var(--terracotta);
+    text-decoration: none;
+    border-bottom: 1px solid var(--terracotta);
+    transition: opacity 0.2s ease;
+  }
+
+  .source-citation a:hover {
+    opacity: 0.7;
+  }
+
+  /* Boutons de téléchargement */
+  .download-section {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 32px 80px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    align-items: center;
+  }
+
+  .download-label {
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--sage);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    width: 100%;
+    margin-bottom: 4px;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 24px;
+    border: none;
+    cursor: pointer;
+    font-family: var(--sans);
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    letter-spacing: 0.3px;
+  }
+
+  .btn-primary {
+    background: var(--terracotta-dark);
+    color: var(--cream);
+  }
+
+  .btn-primary:hover {
+    background: var(--terracotta);
+  }
+
+  .btn-secondary {
+    background: transparent;
+    color: var(--sage-dark);
+    border: 1.5px solid var(--sage);
+  }
+
+  .btn-secondary:hover {
+    background: var(--sage);
+    color: var(--cream);
+  }
+
+  .btn svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  /* Conteneur infographie */
+  .infographic-wrapper {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 32px 80px;
+  }
+
+  .infographic-frame {
+    background: var(--cream);
+    border: 1px solid rgba(107, 46, 26, 0.15);
+    overflow: hidden;
+  }
+
+  .infographic-frame img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  /* Section À propos */
+  .about-section {
+    background: var(--terracotta-dark);
+    color: var(--cream);
+    padding: 80px 32px;
+  }
+
+  .about-content {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  .about-eyebrow {
+    font-size: 13px;
+    font-weight: 500;
+    color: rgba(244, 239, 230, 0.7);
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+
+  .about-section h2 {
+    font-family: var(--serif);
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 500;
+    line-height: 1.2;
+    margin-bottom: 32px;
+    letter-spacing: -0.01em;
+  }
+
+  .about-section p {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+    max-width: 720px;
+  }
+
+  .about-section p strong {
+    font-weight: 500;
+    color: #F4EFE6;
+  }
+
+  /* Footer */
+  .footer {
+    padding: 60px 32px 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+    border-top: 1px solid rgba(107, 46, 26, 0.2);
+  }
+
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 40px;
+  }
+
+  .footer-block h3 {
+    font-family: var(--sans);
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--terracotta-dark);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+
+  .footer-block p {
+    font-size: 14px;
+    color: var(--ink);
+    line-height: 1.6;
+  }
+
+  .footer-block .author-name {
+    font-family: var(--serif);
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--terracotta-dark);
+    margin-bottom: 8px;
+  }
+
+  .footer-block a {
+    color: var(--terracotta);
+    text-decoration: none;
+    border-bottom: 1px solid var(--terracotta);
+  }
+
+  .footer-meta {
+    font-size: 12px;
+    color: var(--sage-dark);
+    font-style: italic;
+    line-height: 1.6;
+    padding-top: 24px;
+    border-top: 1px solid rgba(107, 46, 26, 0.1);
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .header-bar {
+      padding: 12px 20px;
+      font-size: 11px;
+      letter-spacing: 1.5px;
+    }
+
+    .header-bar span:last-child {
+      display: none;
+    }
+
+    .hero, .source-block, .download-section, .infographic-wrapper {
+      padding-left: 20px;
+      padding-right: 20px;
+    }
+
+    .hero {
+      padding-top: 50px;
+      padding-bottom: 40px;
+    }
+
+    .about-section {
+      padding: 60px 20px;
+    }
+
+    .footer {
+      padding: 40px 20px 30px;
+    }
+
+    .footer-grid {
+      grid-template-columns: 1fr;
+      gap: 30px;
+    }
+
+    .download-section {
+      flex-direction: column;
+      align-items: stretch;
+    }
+
+    .btn {
+      justify-content: center;
+    }
+  }
+</style>
+</head>
+<body>
+
+<!-- Bandeau supérieur -->
+<div class="header-bar">
+  <span>L'illusion de compétence à l'ère de l'IA</span>
+  <span>N°01 / 2026</span>
+</div>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-eyebrow">Synthèse infographique</div>
+  <h1>
+    Tu produis avec l'IA.
+    <em>Mais sais-tu vraiment faire ?</em>
+  </h1>
+  <div class="hero-divider"></div>
+  <p class="hero-lede">
+    Quand la fluidité d'un texte généré te fait croire que cette intelligence est devenue la tienne.
+  </p>
+</section>
+
+<!-- Source -->
+<div class="source-block">
+  <div class="source-label">D'après</div>
+  <p class="source-citation">
+    Kim, H., Yu, H. &amp; Yi, H. (2026). <em>The LLM Fallacy: Misattribution in AI-Assisted Cognitive Workflows.</em>
+    <a href="https://arxiv.org/abs/2604.14807" target="_blank" rel="noopener">arXiv:2604.14807</a> · ddai Inc.
+  </p>
+</div>
+
+<!-- Téléchargements -->
+<div class="download-section">
+  <div class="download-label">Télécharger la ressource</div>
+  <a href="llm_fallacy_infographie.svg" download class="btn btn-primary">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+      <polyline points="7 10 12 15 17 10"></polyline>
+      <line x1="12" y1="15" x2="12" y2="3"></line>
+    </svg>
+    SVG vectoriel
+  </a>
+  <a href="llm_fallacy_infographie.png" download class="btn btn-primary">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+      <polyline points="7 10 12 15 17 10"></polyline>
+      <line x1="12" y1="15" x2="12" y2="3"></line>
+    </svg>
+    PNG haute résolution
+  </a>
+  <a href="https://arxiv.org/abs/2604.14807" target="_blank" rel="noopener" class="btn btn-secondary">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+      <polyline points="15 3 21 3 21 9"></polyline>
+      <line x1="10" y1="14" x2="21" y2="3"></line>
+    </svg>
+    Article source (arXiv)
+  </a>
+</div>
+
+<!-- Infographie -->
+<div class="infographic-wrapper">
+  <div class="infographic-frame">
+    <img src="llm_fallacy_infographie.png" alt="Infographie LLM Fallacy : l'illusion de compétence à l'ère de l'IA">
+  </div>
+</div>
+
+<!-- À propos -->
+<section class="about-section">
+  <div class="about-content">
+    <div class="about-eyebrow">À propos de cette synthèse</div>
+    <h2>Une lecture critique, pas une caution</h2>
+    <p>
+      Le LLM Fallacy désigne, selon ses auteurs, l'erreur d'attribution cognitive qui fait interpréter à tort les sorties produites avec l'IA comme la preuve d'une compétence indépendante. Le concept couvre six domaines (computationnel, linguistique, analytique, créatif, épistémique, professionnel) et s'articule autour d'un mécanisme à plusieurs facteurs.
+    </p>
+    <p>
+      Cette infographie en synthétise les points centraux pour un public francophone, en formation, en évaluation et en recrutement. Elle conserve un bloc d'honnêteté intellectuelle : <strong>l'article reste un construit conceptuel sans validation empirique contrôlée</strong>, et il a lui-même été produit en collaboration humain-IA via un framework de prompting auto-cité par les auteurs.
+    </p>
+    <p>
+      La ressource est librement réutilisable. Toute republication apprécie la mention de l'auteur de la synthèse et de la source originale.
+    </p>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-block">
+      <h3>Synthèse</h3>
+      <p class="author-name">Rochane Kherbouche</p>
+      <p>Technopédagogue, ambassadeur IA</p>
+      <p style="margin-top: 8px;"><a href="https://rochane.fr" target="_blank" rel="noopener">rochane.fr</a></p>
+    </div>
+    <div class="footer-block">
+      <h3>Source</h3>
+      <p>Kim, H., Yu, H. &amp; Yi, H. (2026)</p>
+      <p><em>The LLM Fallacy: Misattribution in AI-Assisted Cognitive Workflows</em></p>
+      <p style="margin-top: 8px;"><a href="https://arxiv.org/abs/2604.14807" target="_blank" rel="noopener">arXiv:2604.14807</a> · ddai Inc.</p>
+    </div>
+  </div>
+  <p class="footer-meta">
+    Mise en forme et lecture critique indépendantes, contenu non endossé par les auteurs de l'article.
+    Ressource publiée sous licence permettant le partage avec attribution.
+  </p>
+</footer>
+
+</body>
+</html>

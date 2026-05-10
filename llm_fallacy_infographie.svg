@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 4400" width="1200" height="4400" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrowTerra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M2 1L8 5L2 9" fill="none" stroke="#B85C3C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="4400" fill="#F4EFE6"/>
+
+  <!-- BLOC 1 : ACCROCHE -->
+  <rect x="0" y="0" width="1200" height="80" fill="#B85C3C"/>
+  <text x="60" y="50" font-size="18" font-weight="500" fill="#F4EFE6" letter-spacing="3">L'ILLUSION DE COMPÉTENCE À L'ÈRE DE L'IA</text>
+  <text x="1140" y="50" font-size="14" font-weight="400" fill="#F4EFE6" text-anchor="end" letter-spacing="2">N°01 / 2026</text>
+
+  <text x="60" y="220" font-size="78" font-weight="700" fill="#6B2E1A" font-family="Georgia, serif">Tu produis</text>
+  <text x="60" y="310" font-size="78" font-weight="700" fill="#6B2E1A" font-family="Georgia, serif">avec l'IA.</text>
+  <text x="60" y="400" font-size="78" font-weight="400" font-style="italic" fill="#B85C3C" font-family="Georgia, serif">Mais sais-tu</text>
+  <text x="60" y="490" font-size="78" font-weight="400" font-style="italic" fill="#B85C3C" font-family="Georgia, serif">vraiment faire ?</text>
+
+  <line x1="60" y1="540" x2="200" y2="540" stroke="#7A8B6F" stroke-width="3"/>
+
+  <text x="60" y="595" font-size="22" font-weight="400" fill="#3D4A36">Quand la fluidité d'un texte généré te fait croire</text>
+  <text x="60" y="625" font-size="22" font-weight="400" fill="#3D4A36">que cette intelligence est devenue la tienne.</text>
+
+  <text x="60" y="690" font-size="13" font-weight="500" fill="#7A8B6F" letter-spacing="2">D'APRÈS</text>
+  <text x="60" y="715" font-size="14" font-weight="400" fill="#2A2520">Kim, Yu &amp; Yi (2026). The LLM Fallacy: Misattribution in AI-Assisted</text>
+  <text x="60" y="735" font-size="14" font-weight="400" fill="#2A2520">Cognitive Workflows. arXiv:2604.14807</text>
+
+  <!-- BLOC 2 : DÉFINITION -->
+  <text x="60" y="850" font-size="14" font-weight="500" fill="#B85C3C" letter-spacing="3">— 01 —</text>
+  <text x="60" y="895" font-size="36" font-weight="500" fill="#6B2E1A" font-family="Georgia, serif">De quoi parle-t-on ?</text>
+
+  <rect x="60" y="930" width="1080" height="180" fill="#6B2E1A"/>
+  <text x="100" y="980" font-size="14" font-weight="500" fill="#F4EFE6" letter-spacing="2">DÉFINITION</text>
+  <text x="100" y="1025" font-size="22" font-weight="400" fill="#F4EFE6" font-style="italic">« Erreur d'attribution cognitive par laquelle on interprète</text>
+  <text x="100" y="1055" font-size="22" font-weight="400" fill="#F4EFE6" font-style="italic">à tort les sorties produites avec l'IA comme la preuve</text>
+  <text x="100" y="1085" font-size="22" font-weight="400" fill="#F4EFE6" font-style="italic">de sa propre compétence indépendante. »</text>
+
+  <text x="60" y="1170" font-size="16" font-weight="500" fill="#3D4A36" letter-spacing="2">CE N'EST PAS À CONFONDRE AVEC</text>
+
+  <rect x="60" y="1200" width="340" height="200" fill="#F4EFE6" stroke="#B85C3C" stroke-width="1"/>
+  <text x="80" y="1240" font-size="14" font-weight="500" fill="#B85C3C" letter-spacing="2">≠ HALLUCINATION</text>
+  <line x1="80" y1="1255" x2="120" y2="1255" stroke="#B85C3C" stroke-width="2"/>
+  <text x="80" y="1290" font-size="15" font-weight="400" fill="#2A2520">L'hallucination concerne</text>
+  <text x="80" y="1313" font-size="15" font-weight="400" fill="#2A2520">l'exactitude du contenu</text>
+  <text x="80" y="1336" font-size="15" font-weight="400" fill="#2A2520">produit. Le LLM Fallacy</text>
+  <text x="80" y="1359" font-size="15" font-weight="400" fill="#2A2520">opère même sur un</text>
+  <text x="80" y="1382" font-size="15" font-weight="400" fill="#2A2520">contenu juste.</text>
+
+  <rect x="430" y="1200" width="340" height="200" fill="#F4EFE6" stroke="#7A8B6F" stroke-width="1"/>
+  <text x="450" y="1240" font-size="13" font-weight="500" fill="#7A8B6F" letter-spacing="2">≠ BIAIS D'AUTOMATISATION</text>
+  <line x1="450" y1="1255" x2="490" y2="1255" stroke="#7A8B6F" stroke-width="2"/>
+  <text x="450" y="1290" font-size="15" font-weight="400" fill="#2A2520">Le biais d'automatisation</text>
+  <text x="450" y="1313" font-size="15" font-weight="400" fill="#2A2520">porte sur la confiance</text>
+  <text x="450" y="1336" font-size="15" font-weight="400" fill="#2A2520">accordée. Le LLM Fallacy</text>
+  <text x="450" y="1359" font-size="15" font-weight="400" fill="#2A2520">porte sur l'attribution</text>
+  <text x="450" y="1382" font-size="15" font-weight="400" fill="#2A2520">de la compétence.</text>
+
+  <rect x="800" y="1200" width="340" height="200" fill="#F4EFE6" stroke="#B85C3C" stroke-width="1"/>
+  <text x="820" y="1240" font-size="13" font-weight="500" fill="#B85C3C" letter-spacing="2">≠ EXTERNALISATION COGNITIVE</text>
+  <line x1="820" y1="1255" x2="860" y2="1255" stroke="#B85C3C" stroke-width="2"/>
+  <text x="820" y="1290" font-size="15" font-weight="400" fill="#2A2520">L'externalisation est une</text>
+  <text x="820" y="1313" font-size="15" font-weight="400" fill="#2A2520">délégation d'effort. Le LLM</text>
+  <text x="820" y="1336" font-size="15" font-weight="400" fill="#2A2520">Fallacy concerne ce que tu</text>
+  <text x="820" y="1359" font-size="15" font-weight="400" fill="#2A2520">crois avoir produit toi,</text>
+  <text x="820" y="1382" font-size="15" font-weight="400" fill="#2A2520">au final.</text>
+
+  <!-- BLOC 3 : MÉCANISME -->
+  <text x="60" y="1500" font-size="14" font-weight="500" fill="#B85C3C" letter-spacing="3">— 02 —</text>
+  <text x="60" y="1545" font-size="36" font-weight="500" fill="#6B2E1A" font-family="Georgia, serif">Comment l'illusion se forme</text>
+
+  <text x="60" y="1605" font-size="13" font-weight="500" fill="#7A8B6F" letter-spacing="2">PROPRIÉTÉS DU SYSTÈME</text>
+
+  <rect x="60" y="1625" width="340" height="100" fill="#F4EFE6" stroke="#B85C3C" stroke-width="1.5"/>
+  <text x="230" y="1665" font-size="17" font-weight="500" fill="#6B2E1A" text-anchor="middle">Opacité</text>
+  <text x="230" y="1695" font-size="13" font-weight="400" fill="#2A2520" text-anchor="middle">Le processus de génération</text>
+  <text x="230" y="1712" font-size="13" font-weight="400" fill="#2A2520" text-anchor="middle">reste invisible</text>
+
+  <rect x="430" y="1625" width="340" height="100" fill="#F4EFE6" stroke="#B85C3C" stroke-width="1.5"/>
+  <text x="600" y="1665" font-size="17" font-weight="500" fill="#6B2E1A" text-anchor="middle">Fluence</text>
+  <text x="600" y="1695" font-size="13" font-weight="400" fill="#2A2520" text-anchor="middle">La sortie est si fluide qu'elle</text>
+  <text x="600" y="1712" font-size="13" font-weight="400" fill="#2A2520" text-anchor="middle">paraît compétente</text>
+
+  <rect x="800" y="1625" width="340" height="100" fill="#F4EFE6" stroke="#B85C3C" stroke-width="1.5"/>
+  <text x="970" y="1665" font-size="17" font-weight="500" fill="#6B2E1A" text-anchor="middle">Immédiateté</text>
+  <text x="970" y="1695" font-size="13" font-weight="400" fill="#2A2520" text-anchor="middle">La boucle prompt-réponse</text>
+  <text x="970" y="1712" font-size="13" font-weight="400" fill="#2A2520" text-anchor="middle">est sans friction</text>
+
+  <line x1="230" y1="1735" x2="230" y2="1785" stroke="#B85C3C" stroke-width="1.5" marker-end="url(#arrowTerra)"/>
+  <line x1="600" y1="1735" x2="600" y2="1785" stroke="#B85C3C" stroke-width="1.5" marker-end="url(#arrowTerra)"/>
+  <line x1="970" y1="1735" x2="970" y2="1785" stroke="#B85C3C" stroke-width="1.5" marker-end="url(#arrowTerra)"/>
+
+  <text x="60" y="1820" font-size="13" font-weight="500" fill="#7A8B6F" letter-spacing="2">MÉDIATEURS COGNITIFS</text>
+
+  <rect x="60" y="1840" width="525" height="110" fill="#7A8B6F"/>
+  <text x="322" y="1885" font-size="18" font-weight="500" fill="#F4EFE6" text-anchor="middle">Ambiguïté attributionnelle</text>
+  <text x="322" y="1915" font-size="13" font-weight="400" fill="#F4EFE6" text-anchor="middle">Tu n'arrives plus à séparer ce que tu as apporté</text>
+  <text x="322" y="1932" font-size="13" font-weight="400" fill="#F4EFE6" text-anchor="middle">de ce que la machine a produit</text>
+
+  <rect x="615" y="1840" width="525" height="110" fill="#7A8B6F"/>
+  <text x="877" y="1885" font-size="18" font-weight="500" fill="#F4EFE6" text-anchor="middle">Externalisation cognitive</text>
+  <text x="877" y="1915" font-size="13" font-weight="400" fill="#F4EFE6" text-anchor="middle">Ton cerveau s'engage moins, l'auto-évaluation</text>
+  <text x="877" y="1932" font-size="13" font-weight="400" fill="#F4EFE6" text-anchor="middle">de tes compétences se dégrade</text>
+
+  <line x1="600" y1="1960" x2="600" y2="2020" stroke="#B85C3C" stroke-width="2" marker-end="url(#arrowTerra)"/>
+
+  <rect x="60" y="2040" width="1080" height="140" fill="#6B2E1A"/>
+  <text x="600" y="2085" font-size="14" font-weight="500" fill="#F4EFE6" text-anchor="middle" letter-spacing="3">RÉSULTAT</text>
+  <text x="600" y="2125" font-size="28" font-weight="500" fill="#F4EFE6" text-anchor="middle" font-family="Georgia, serif">Divergence ∆C</text>
+  <text x="600" y="2155" font-size="16" font-weight="400" fill="#F4EFE6" text-anchor="middle" font-style="italic">entre ce que tu crois savoir faire et ce que tu sais réellement faire</text>
+
+  <!-- BLOC 4 : TYPOLOGIE -->
+  <text x="60" y="2280" font-size="14" font-weight="500" fill="#B85C3C" letter-spacing="3">— 03 —</text>
+  <text x="60" y="2325" font-size="36" font-weight="500" fill="#6B2E1A" font-family="Georgia, serif">Six terrains où l'illusion frappe</text>
+
+  <circle cx="105" cy="2410" r="22" fill="#B85C3C"/>
+  <text x="105" y="2418" font-size="20" font-weight="500" fill="#F4EFE6" text-anchor="middle" font-family="Georgia, serif">01</text>
+  <text x="155" y="2400" font-size="20" font-weight="500" fill="#6B2E1A">Computationnel</text>
+  <text x="155" y="2425" font-size="14" font-weight="400" fill="#2A2520">Tu produis du code qui fonctionne, sans comprendre l'architecture</text>
+  <text x="155" y="2445" font-size="14" font-weight="400" fill="#2A2520">qui le porte. L'exécution n'est pas la maîtrise.</text>
+
+  <line x1="60" y1="2480" x2="1140" y2="2480" stroke="#7A8B6F" stroke-width="0.5" opacity="0.4"/>
+
+  <circle cx="105" cy="2530" r="22" fill="#B85C3C"/>
+  <text x="105" y="2538" font-size="20" font-weight="500" fill="#F4EFE6" text-anchor="middle" font-family="Georgia, serif">02</text>
+  <text x="155" y="2520" font-size="20" font-weight="500" fill="#6B2E1A">Linguistique</text>
+  <text x="155" y="2545" font-size="14" font-weight="400" fill="#2A2520">Tu rédiges dans une langue que tu ne parles pas. La fluence du</text>
+  <text x="155" y="2565" font-size="14" font-weight="400" fill="#2A2520">texte généré ne reflète pas ta compétence linguistique réelle.</text>
+
+  <line x1="60" y1="2600" x2="1140" y2="2600" stroke="#7A8B6F" stroke-width="0.5" opacity="0.4"/>
+
+  <circle cx="105" cy="2650" r="22" fill="#B85C3C"/>
+  <text x="105" y="2658" font-size="20" font-weight="500" fill="#F4EFE6" text-anchor="middle" font-family="Georgia, serif">03</text>
+  <text x="155" y="2640" font-size="20" font-weight="500" fill="#6B2E1A">Analytique</text>
+  <text x="155" y="2665" font-size="14" font-weight="400" fill="#2A2520">Tu reproduis un raisonnement structuré que tu n'as pas construit.</text>
+  <text x="155" y="2685" font-size="14" font-weight="400" fill="#2A2520">La forme du raisonnement masque l'absence du processus.</text>
+
+  <line x1="60" y1="2720" x2="1140" y2="2720" stroke="#7A8B6F" stroke-width="0.5" opacity="0.4"/>
+
+  <circle cx="105" cy="2770" r="22" fill="#7A8B6F"/>
+  <text x="105" y="2778" font-size="20" font-weight="500" fill="#F4EFE6" text-anchor="middle" font-family="Georgia, serif">04</text>
+  <text x="155" y="2760" font-size="20" font-weight="500" fill="#6B2E1A">Créatif</text>
+  <text x="155" y="2785" font-size="14" font-weight="400" fill="#2A2520">Tu signes un texte que la machine a largement composé. L'autorat</text>
+  <text x="155" y="2805" font-size="14" font-weight="400" fill="#2A2520">déclaré dépasse l'autorat réellement vécu.</text>
+
+  <line x1="60" y1="2840" x2="1140" y2="2840" stroke="#7A8B6F" stroke-width="0.5" opacity="0.4"/>
+
+  <circle cx="105" cy="2890" r="22" fill="#7A8B6F"/>
+  <text x="105" y="2898" font-size="20" font-weight="500" fill="#F4EFE6" text-anchor="middle" font-family="Georgia, serif">05</text>
+  <text x="155" y="2880" font-size="20" font-weight="500" fill="#6B2E1A">Épistémique</text>
+  <text x="155" y="2905" font-size="14" font-weight="400" fill="#2A2520">Tu confonds l'accès à une information avec sa maîtrise conceptuelle.</text>
+  <text x="155" y="2925" font-size="14" font-weight="400" fill="#2A2520">L'illusion de profondeur explicative (Rozenblit &amp; Keil, 2002).</text>
+
+  <line x1="60" y1="2960" x2="1140" y2="2960" stroke="#7A8B6F" stroke-width="0.5" opacity="0.4"/>
+
+  <circle cx="105" cy="3010" r="22" fill="#7A8B6F"/>
+  <text x="105" y="3018" font-size="20" font-weight="500" fill="#F4EFE6" text-anchor="middle" font-family="Georgia, serif">06</text>
+  <text x="155" y="3000" font-size="20" font-weight="500" fill="#6B2E1A">Professionnel</text>
+  <text x="155" y="3025" font-size="14" font-weight="400" fill="#2A2520">Tu déclares des compétences que tu ne saurais redéployer sans</text>
+  <text x="155" y="3045" font-size="14" font-weight="400" fill="#2A2520">assistance. CV, entretiens, livrables, le décalage s'installe.</text>
+
+  <!-- BLOC 5 : CONSÉQUENCES -->
+  <text x="60" y="3140" font-size="14" font-weight="500" fill="#B85C3C" letter-spacing="3">— 04 —</text>
+  <text x="60" y="3185" font-size="36" font-weight="500" fill="#6B2E1A" font-family="Georgia, serif">Là où ça casse les institutions</text>
+
+  <text x="60" y="3225" font-size="16" font-weight="400" fill="#3D4A36" font-style="italic">Quand les outputs deviennent des proxys instables de la compétence.</text>
+
+  <rect x="60" y="3260" width="340" height="200" fill="#F4EFE6" stroke="#6B2E1A" stroke-width="1.5"/>
+  <rect x="60" y="3260" width="340" height="40" fill="#6B2E1A"/>
+  <text x="80" y="3287" font-size="16" font-weight="500" fill="#F4EFE6">Recrutement</text>
+  <text x="80" y="3330" font-size="13" font-weight="400" fill="#2A2520">Les portfolios et tests</text>
+  <text x="80" y="3350" font-size="13" font-weight="400" fill="#2A2520">techniques surévaluent les</text>
+  <text x="80" y="3370" font-size="13" font-weight="400" fill="#2A2520">candidat·es qui produisent</text>
+  <text x="80" y="3390" font-size="13" font-weight="400" fill="#2A2520">avec assistance, sans la</text>
+  <text x="80" y="3410" font-size="13" font-weight="400" fill="#2A2520">détecter. La performance</text>
+  <text x="80" y="3430" font-size="13" font-weight="400" fill="#2A2520">en condition autonome</text>
+  <text x="80" y="3450" font-size="13" font-weight="400" fill="#2A2520">n'est plus garantie.</text>
+
+  <rect x="430" y="3260" width="340" height="200" fill="#F4EFE6" stroke="#6B2E1A" stroke-width="1.5"/>
+  <rect x="430" y="3260" width="340" height="40" fill="#6B2E1A"/>
+  <text x="450" y="3287" font-size="16" font-weight="500" fill="#F4EFE6">Formation, évaluation</text>
+  <text x="450" y="3330" font-size="13" font-weight="400" fill="#2A2520">Les productions des</text>
+  <text x="450" y="3350" font-size="13" font-weight="400" fill="#2A2520">apprenant·es ne reflètent</text>
+  <text x="450" y="3370" font-size="13" font-weight="400" fill="#2A2520">plus l'apprentissage. Les</text>
+  <text x="450" y="3390" font-size="13" font-weight="400" fill="#2A2520">dispositifs centrés sur le</text>
+  <text x="450" y="3410" font-size="13" font-weight="400" fill="#2A2520">livrable doivent céder la</text>
+  <text x="450" y="3430" font-size="13" font-weight="400" fill="#2A2520">place à des dispositifs</text>
+  <text x="450" y="3450" font-size="13" font-weight="400" fill="#2A2520">centrés sur le processus.</text>
+
+  <rect x="800" y="3260" width="340" height="200" fill="#F4EFE6" stroke="#6B2E1A" stroke-width="1.5"/>
+  <rect x="800" y="3260" width="340" height="40" fill="#6B2E1A"/>
+  <text x="820" y="3287" font-size="16" font-weight="500" fill="#F4EFE6">Certification, expertise</text>
+  <text x="820" y="3330" font-size="13" font-weight="400" fill="#2A2520">Les diplômes et certifications</text>
+  <text x="820" y="3350" font-size="13" font-weight="400" fill="#2A2520">basés sur des outputs</text>
+  <text x="820" y="3370" font-size="13" font-weight="400" fill="#2A2520">deviennent des signaux</text>
+  <text x="820" y="3390" font-size="13" font-weight="400" fill="#2A2520">instables. Le signalement</text>
+  <text x="820" y="3410" font-size="13" font-weight="400" fill="#2A2520">d'expertise se déconnecte</text>
+  <text x="820" y="3430" font-size="13" font-weight="400" fill="#2A2520">progressivement de la</text>
+  <text x="820" y="3450" font-size="13" font-weight="400" fill="#2A2520">compétence sous-jacente.</text>
+
+  <!-- BLOC 6 : HONNÊTETÉ -->
+  <text x="60" y="3560" font-size="14" font-weight="500" fill="#B85C3C" letter-spacing="3">— 05 —</text>
+  <text x="60" y="3605" font-size="36" font-weight="500" fill="#6B2E1A" font-family="Georgia, serif">Ce que l'article ne dit pas</text>
+
+  <rect x="60" y="3640" width="1080" height="220" fill="none" stroke="#7A8B6F" stroke-width="2" stroke-dasharray="8 8"/>
+  <text x="100" y="3685" font-size="13" font-weight="500" fill="#7A8B6F" letter-spacing="2">À LIRE AVEC RECUL</text>
+
+  <text x="100" y="3720" font-size="16" font-weight="400" fill="#2A2520">— Le LLM Fallacy reste un construit conceptuel. Les auteurs reconnaissent</text>
+  <text x="100" y="3742" font-size="16" font-weight="400" fill="#2A2520">  ne fournir aucune validation empirique contrôlée.</text>
+
+  <text x="100" y="3775" font-size="16" font-weight="400" fill="#2A2520">— Aucune mesure objective de la divergence ∆C n'est proposée. Tout le programme</text>
+  <text x="100" y="3797" font-size="16" font-weight="400" fill="#2A2520">  de recherche reste à conduire.</text>
+
+  <text x="100" y="3830" font-size="16" font-weight="400" fill="#2A2520">— L'article a lui-même été produit en collaboration humain-IA, via un framework</text>
+  <text x="100" y="3852" font-size="16" font-weight="400" fill="#2A2520">  de prompting auto-cité par les auteurs (NLD-P).</text>
+
+  <!-- BLOC 7 : GRILLE -->
+  <text x="60" y="3950" font-size="14" font-weight="500" fill="#B85C3C" letter-spacing="3">— 06 —</text>
+  <text x="60" y="3995" font-size="36" font-weight="500" fill="#6B2E1A" font-family="Georgia, serif">Trois questions pour rester lucide</text>
+
+  <rect x="60" y="4030" width="1080" height="60" fill="#B85C3C"/>
+  <text x="90" y="4068" font-size="18" font-weight="400" fill="#F4EFE6" font-style="italic">01 — Sur cette production, qu'ai-je apporté que la machine n'aurait pas produit seule ?</text>
+
+  <rect x="60" y="4100" width="1080" height="60" fill="#7A8B6F"/>
+  <text x="90" y="4138" font-size="18" font-weight="400" fill="#F4EFE6" font-style="italic">02 — Saurais-je refaire cette tâche, ou une variante, sans assistance ?</text>
+
+  <rect x="60" y="4170" width="1080" height="60" fill="#6B2E1A"/>
+  <text x="90" y="4208" font-size="18" font-weight="400" fill="#F4EFE6" font-style="italic">03 — Si on me demandait d'expliquer le processus à un tiers, le pourrais-je ?</text>
+
+  <!-- PIED DE PAGE -->
+  <line x1="60" y1="4280" x2="1140" y2="4280" stroke="#6B2E1A" stroke-width="1"/>
+
+  <text x="60" y="4315" font-size="14" font-weight="500" fill="#6B2E1A" letter-spacing="2">SYNTHÈSE</text>
+  <text x="60" y="4340" font-size="13" font-weight="400" fill="#2A2520">Rochane Kherbouche</text>
+  <text x="60" y="4358" font-size="12" font-weight="400" fill="#3D4A36" font-style="italic">Mise en forme et lecture critique indépendantes, contenu non endossé par les auteurs.</text>
+
+  <text x="1140" y="4315" font-size="14" font-weight="500" fill="#6B2E1A" text-anchor="end" letter-spacing="2">SOURCE</text>
+  <text x="1140" y="4340" font-size="13" font-weight="400" fill="#2A2520" text-anchor="end">Kim, H., Yu, H. &amp; Yi, H. (2026)</text>
+  <text x="1140" y="4358" font-size="12" font-weight="400" fill="#3D4A36" text-anchor="end" font-style="italic">arXiv:2604.14807, ddai Inc.</text>
+</svg>
