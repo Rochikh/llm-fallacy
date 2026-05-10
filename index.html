@@ -234,100 +234,29 @@
     display: block;
   }
 
-  /* Section À propos */
-  .about-section {
-    background: var(--terracotta-dark);
-    color: var(--cream);
-    padding: 80px 32px;
-  }
-
-  .about-content {
-    max-width: 900px;
-    margin: 0 auto;
-  }
-
-  .about-eyebrow {
-    font-size: 13px;
-    font-weight: 500;
-    color: rgba(244, 239, 230, 0.7);
-    letter-spacing: 2.5px;
-    text-transform: uppercase;
-    margin-bottom: 20px;
-  }
-
-  .about-section h2 {
-    font-family: var(--serif);
-    font-size: clamp(28px, 4vw, 42px);
-    font-weight: 500;
-    line-height: 1.2;
-    margin-bottom: 32px;
-    letter-spacing: -0.01em;
-  }
-
-  .about-section p {
-    font-size: 17px;
-    line-height: 1.7;
-    margin-bottom: 20px;
-    max-width: 720px;
-  }
-
-  .about-section p strong {
-    font-weight: 500;
-    color: #F4EFE6;
-  }
-
-  /* Footer */
-  .footer {
-    padding: 60px 32px 40px;
+  /* Footer minimal */
+  .footer-minimal {
+    padding: 50px 32px 40px;
+    text-align: center;
+    border-top: 1px solid rgba(107, 46, 26, 0.15);
     max-width: 1100px;
     margin: 0 auto;
-    border-top: 1px solid rgba(107, 46, 26, 0.2);
   }
 
-  .footer-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 40px;
-    margin-bottom: 40px;
-  }
-
-  .footer-block h3 {
-    font-family: var(--sans);
-    font-size: 12px;
-    font-weight: 500;
-    color: var(--terracotta-dark);
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    margin-bottom: 12px;
-  }
-
-  .footer-block p {
+  .footer-minimal p {
     font-size: 14px;
-    color: var(--ink);
-    line-height: 1.6;
+    color: var(--sage-dark);
   }
 
-  .footer-block .author-name {
-    font-family: var(--serif);
-    font-size: 18px;
-    font-weight: 500;
-    color: var(--terracotta-dark);
-    margin-bottom: 8px;
-  }
-
-  .footer-block a {
+  .footer-minimal a {
     color: var(--terracotta);
     text-decoration: none;
     border-bottom: 1px solid var(--terracotta);
+    font-weight: 500;
   }
 
-  .footer-meta {
-    font-size: 12px;
-    color: var(--sage-dark);
-    font-style: italic;
-    line-height: 1.6;
-    padding-top: 24px;
-    border-top: 1px solid rgba(107, 46, 26, 0.1);
+  .footer-minimal a:hover {
+    opacity: 0.7;
   }
 
   /* Responsive */
@@ -352,18 +281,10 @@
       padding-bottom: 40px;
     }
 
-    .about-section {
-      padding: 60px 20px;
-    }
-
-    .footer {
+    .footer-minimal {
       padding: 40px 20px 30px;
     }
 
-    .footer-grid {
-      grid-template-columns: 1fr;
-      gap: 30px;
-    }
 
     .download-section {
       flex-direction: column;
@@ -442,42 +363,10 @@
   </div>
 </div>
 
-<!-- À propos -->
-<section class="about-section">
-  <div class="about-content">
-    <div class="about-eyebrow">À propos de cette synthèse</div>
-    <h2>Une lecture critique, pas une caution</h2>
-    <p>
-      Le LLM Fallacy désigne, selon ses auteurs, l'erreur d'attribution cognitive qui fait interpréter à tort les sorties produites avec l'IA comme la preuve d'une compétence indépendante. Le concept couvre six domaines (computationnel, linguistique, analytique, créatif, épistémique, professionnel) et s'articule autour d'un mécanisme à plusieurs facteurs.
-    </p>
-    <p>
-      Cette infographie en synthétise les points centraux pour un public francophone, en formation, en évaluation et en recrutement. Elle conserve un bloc d'honnêteté intellectuelle : <strong>l'article reste un construit conceptuel sans validation empirique contrôlée</strong>, et il a lui-même été produit en collaboration humain-IA via un framework de prompting auto-cité par les auteurs.
-    </p>
-    <p>
-      La ressource est librement réutilisable. Toute republication apprécie la mention de l'auteur de la synthèse et de la source originale.
-    </p>
-  </div>
-</section>
-
-<!-- Footer -->
-<footer class="footer">
-  <div class="footer-grid">
-    <div class="footer-block">
-      <h3>Synthèse</h3>
-      <p class="author-name">Rochane Kherbouche</p>
-      <p>Technopédagogue, ambassadeur IA</p>
-      <p style="margin-top: 8px;"><a href="https://rochane.fr" target="_blank" rel="noopener">rochane.fr</a></p>
-    </div>
-    <div class="footer-block">
-      <h3>Source</h3>
-      <p>Kim, H., Yu, H. &amp; Yi, H. (2026)</p>
-      <p><em>The LLM Fallacy: Misattribution in AI-Assisted Cognitive Workflows</em></p>
-      <p style="margin-top: 8px;"><a href="https://arxiv.org/abs/2604.14807" target="_blank" rel="noopener">arXiv:2604.14807</a> · ddai Inc.</p>
-    </div>
-  </div>
-  <p class="footer-meta">
-    Mise en forme et lecture critique indépendantes, contenu non endossé par les auteurs de l'article.
-    Ressource publiée sous licence permettant le partage avec attribution.
+<!-- Footer minimal -->
+<footer class="footer-minimal">
+  <p>
+    <a href="https://rochane.fr" target="_blank" rel="noopener">rochane.fr</a>
   </p>
 </footer>
 
